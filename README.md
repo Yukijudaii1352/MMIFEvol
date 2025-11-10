@@ -1,7 +1,7 @@
 
 # MMIFEvol
 
-This repository contains the code implementation for the paper "**MMIFEvol: Towards Evolutionary Multimodal Instruction Following**". It provides a framework for the evolution and evaluation of multimodal instructions, focusing on both Task and Constraint dimensions. The codebase includes functionalities for data synthesis, evaluation, and result analysis.
+This repository contains the code implementation for AAAI'26 paper "**MMIFEvol: Towards Evolutionary Multimodal Instruction Following**". 
 
 ## Installation
 
@@ -92,3 +92,4 @@ python analysis.py --imageset coco --testmodel qwensmall --evaltype single
    - If you need to evaluate other models, please implement the loading and inference code of the Model (refer to `./Model/VLLM/qwenvl.py`) and register it in `./Model/models.py`
 
    
+
